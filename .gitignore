@@ -1,0 +1,25 @@
+# Local/generated files
+*.bak
+*.tmp
+__pycache__/
+
+# Large or working data
+dataset/
+images/
+paper_ligt/
+RON-ViT5/
+xlnn_receipt_qa_robustness/
+
+# Editable/source drafts not requested for GitHub upload
+*.docx
+*.pptx
+*.tex
+*.mp3
+*.png
+*.xlsx
+*.pdf
+
+# Keep final PDF artifacts tracked explicitly
+!CS2205.JAN2026.DeCuong.FinalReport.AIO.pdf
+!CS2205.JAN2026.DeCuong.FinalReport.AIO.Slide.pdf
+!poster-đã gộp.pdf
